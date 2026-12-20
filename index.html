@@ -132,6 +132,7 @@ section { padding-block: 5rem 1rem; }
 .now svg { width: 9rem; height: auto; }
 .now h3 { font: 700 1.4rem/1.2 var(--display); letter-spacing: -0.015em; margin: 0.3rem 0 0.5rem; }
 .now p { color: var(--muted); margin: 0; }
+.now .tags { margin: 0.9rem 0 0; }
 .now .live { display: inline-flex; align-items: center; gap: 0.45rem; }
 .now .live::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); }
 .balance .base, .balance .leg { stroke: var(--muted); stroke-width: 3; stroke-linecap: round; fill: none; }
@@ -262,7 +263,8 @@ footer .big a:hover { text-decoration: none; color: var(--accent); }
       <div>
         <div class="label live">RIGHT NOW</div>
         <h3 id="now-h">Building a ball-balancing robot</h3>
-        <p>A platform that tilts itself to keep a ball centered on top. I'm using it to learn embedded systems, from reading sensors and driving motors to running a control loop fast enough to keep the ball from rolling off.</p>
+        <p>A platform that tilts itself to keep a ball centered on top. An ESP32 dev board drives servos that tilt the plate, and I'm using it to learn embedded systems, from reading sensors and driving servos to running a control loop fast enough to keep the ball from rolling off.</p>
+        <ul class="tags"><li>ESP32</li><li>Servos</li><li>Embedded systems</li></ul>
       </div>
     </div>
   </section>
